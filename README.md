@@ -1,10 +1,10 @@
-# 🪐 Cave Explorer — AI-Powered Mars Cave Exploration
+# Cave Explorer — AI-Powered Mars Cave Exploration
 
 Cave Explorer is a Python-based robotics simulation in which an autonomous quadruped robot explores randomly generated Martian lava tubes. The robot maps unknown underground environments, avoids obstacles, identifies potential scientific targets, manages its battery, and attempts to return safely to the surface.
 
 The project demonstrates how AI search algorithms, autonomous navigation, and robotic mapping can support future Mars cave exploration missions.
 
-## ✨ Features
+## Features
 
 - **Procedural Cave Generation:** Generates winding tunnels, branching passages, chambers, dead ends, and obstacles using reproducible random seeds.
 - **Autonomous Exploration:** Uses frontier-based exploration to identify promising unexplored regions.
@@ -17,7 +17,7 @@ The project demonstrates how AI search algorithms, autonomous navigation, and ro
 - **Map Export:** Saves the discovered map, robot path, mission metadata, and exploration logs for later analysis.
 - **Reproducible Missions:** Uses configurable random seeds to generate the same cave for repeatable experiments.
 
-## 🧠 AI Techniques
+## AI Techniques
 
 | Technique | Purpose |
 |---|---|
@@ -32,7 +32,7 @@ The project demonstrates how AI search algorithms, autonomous navigation, and ro
 
 The controller adapts its navigation strategy as the robot discovers obstacles, enters different cave regions, or approaches its battery safety limit.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - Python 3.11+
 - Pygame-CE
@@ -40,7 +40,7 @@ The controller adapts its navigation strategy as the robot discovers obstacles, 
 - Procedural environment generation
 - Grid-based robotic mapping and path planning
 
-## 🚀 Getting Started
+## Getting Started
 
 ### 1. Clone the repository
 
@@ -81,7 +81,7 @@ python main.py --seed 27125 --difficulty Small
 
 Change the seed to generate another cave. Reuse the same seed to reproduce an environment.
 
-## 🎮 Controls
+## Controls
 
 | Key | Action |
 |---|---|
@@ -100,7 +100,7 @@ Change the seed to generate another cave. Reuse the same seed to reproduce an en
 | `F11` | Toggle fullscreen |
 | `Esc` | Return to the menu or quit |
 
-## 🗺️ Mapping and Data Export
+## Mapping and Data Export
 
 The robot constructs its own map using simulated sensor observations. Unknown areas remain unexplored until detected by its sensors.
 
@@ -113,11 +113,11 @@ Mission data can be exported to the `reports/` directory. Depending on the expor
 
 The exported data can represent a cave survey that a real rover might transmit to Earth after establishing communication with a surface relay.
 
-## 🎯 Project Objective
+## Project Objective
 
 The goal is to demonstrate how autonomous robots can explore hazardous underground environments where direct human control is difficult. By combining mapping, search algorithms, obstacle avoidance, and energy-aware planning, Cave Explorer provides an educational foundation for studying AI in planetary exploration.
 
-## ⚠️ Limitations
+## Limitations
 
 - This is an educational simulation, not a flight-ready robotics system.
 - The environment and sensors are simulated rather than based on validated Mars hardware.
@@ -125,7 +125,7 @@ The goal is to demonstrate how autonomous robots can explore hazardous undergrou
 - Scientific detections are illustrative and do not establish the existence of life.
 - Mission completion and full cave coverage are not guaranteed for every random environment.
 
-## 🔮 Future Improvements
+## Future Improvements
 
 - 3D terrain mapping and more realistic cave rendering.
 - Cooperative exploration using multiple robots.
@@ -133,7 +133,7 @@ The goal is to demonstrate how autonomous robots can explore hazardous undergrou
 - More robust recovery and energy-aware route planning.
 - More realistic sensor models and scientific measurements.
 
-## 📄 License
+## License
 
 Choose an open-source license for your repository, such as the MIT License, and include its license text in a `LICENSE` file.
 
